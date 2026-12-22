@@ -32,7 +32,7 @@
     "autoprefixer": "^10.4.14",
     "graphql": "^16.6.0",
     "isomorphic-unfetch": "^4.0.2",
-    "jsdom": "^26.1.0",
+    "jsdom": "^31.3.0",
     "postcss": "^8.4.23",
     "schema-dts": "^1.1.2",
     "svelte": "^5.33.18",
